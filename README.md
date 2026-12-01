@@ -20,3 +20,6 @@ https://github.com/natgrace550-ops/Math311-Linear-Algebra/blob/main/Natalie_Math
 
 4. Sports Team Rankings
 https://github.com/natgrace550-ops/Math311-Linear-Algebra/blob/main/Natalie_Sports_Teams_Rankings.ipynb
+
+5. Single Value Decomposition
+https://github.com/natgrace550-ops/Math311-Linear-Algebra/blob/main/Natalie_Explore_Impact_of_Eigenvalues_for_non_square_matrices.ipynb
