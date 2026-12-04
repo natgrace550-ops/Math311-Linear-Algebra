@@ -15,10 +15,10 @@ https://github.com/natgrace550-ops/Math311-Linear-Algebra/blob/main/Natalie_The_
 3.  Secret Number
 https://github.com/natgrace550-ops/Math311-Linear-Algebra/blob/main/Natalie_Math_311_secret_number.ipynb
 
-
-
 4. Sports Team Rankings
 https://github.com/natgrace550-ops/Math311-Linear-Algebra/blob/main/Natalie_Sports_Teams_Rankings.ipynb
 
 5. Single Value Decomposition
 https://github.com/natgrace550-ops/Math311-Linear-Algebra/blob/main/Natalie_Explore_Impact_of_Eigenvalues_for_non_square_matrices.ipynb
+
+This contains projections from Linear Algebra, Fall 2026. This class was not a coding course, so all Python, matplotlib, and numpy, coding was modified from instructor-provided code. 
