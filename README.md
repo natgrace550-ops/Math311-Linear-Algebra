@@ -3,6 +3,7 @@ This contains Python projects for implementing Linear Algebra ideas.
 
 1. Solve Systems of Equations using Colab and Python
 Using Google Co-Laboratory to introduce the idea of solving systems of equations with code:
+
 (https://colab.research.google.com/drive/1Ia_OwWqMax5JIUJJ6nIR6UOiLQ-Ds2_j#scrollTo=teSTnJWS4-GS
 )
 
