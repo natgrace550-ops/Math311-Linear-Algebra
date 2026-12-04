@@ -1,4 +1,4 @@
-### Math311-Linear-Algebra
+### Math311-Linear Algebra
 This contains Python projects for implementing Linear Algebra ideas.
 
 1. Solve Systems of Equations using Colab and Python
