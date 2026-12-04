@@ -1,6 +1,7 @@
 # Math311-Linear-Algebra
 This contains Python projects for implementing Linear Algebra ideas.
-Projects
+
+Projects:
 
 1. Solve Systems of Equations using Colab and Python
 https://colab.research.google.com/drive/1Ia_OwWqMax5JIUJJ6nIR6UOiLQ-Ds2_j#scrollTo=teSTnJWS4-GS
