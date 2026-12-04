@@ -18,6 +18,7 @@ Short description of the project: We used Markov's Chain to predict where people
 (https://github.com/natgrace550-ops/Math311-Linear-Algebra/blob/main/Natalie_Math_311_secret_number.ipynb)
 
 4. Sports Team Rankings
+Short description of the project: Used competition data to determine the overall strength of the teams.
 
 (https://github.com/natgrace550-ops/Math311-Linear-Algebra/blob/main/Natalie_Sports_Teams_Rankings.ipynb)
 
