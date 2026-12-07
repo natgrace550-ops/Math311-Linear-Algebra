@@ -9,7 +9,7 @@ Using Google Co-Laboratory to introduce the idea of solving systems of equations
 
 2. Transition Matrices & Markov's Chain
 
-Short description of the project: We used Markov's Chain to predict where people would go be at a Ski Hill. We set up a system to predict trends of people that is useful for marketing.
+We used Markov's Chain to predict where people would go be at a Ski Hill. We set up a system to predict trends of people that is useful for marketing.
 
 (https://github.com/natgrace550-ops/Math311-Linear-Algebra/blob/main/Natalie_The_Ski_Hill_Transition_Matrices_and_Markov_Chains.ipynb)
 
@@ -18,7 +18,8 @@ Short description of the project: We used Markov's Chain to predict where people
 (https://github.com/natgrace550-ops/Math311-Linear-Algebra/blob/main/Natalie_Math_311_secret_number.ipynb)
 
 4. Sports Team Rankings
-Short description of the project: Used competition data to determine the overall strength of the teams.
+
+We used competition data to determine the overall strength of the teams.
 
 (https://github.com/natgrace550-ops/Math311-Linear-Algebra/blob/main/Natalie_Sports_Teams_Rankings.ipynb)
 
